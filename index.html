@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐕 فندق لوفينغ هومز للكلاب - هونغ كونغ</title>
+    <!-- رابط لملف الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- رابط لملف التنسيقات الخاص بك -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader"><div class="loader"></div></div>
+
+    <header>
+        <nav>
+            <div class="logo"><span class="logo-icon">🐕</span> لوفينغ هومز - هونغ كونغ</div>
+            <i class="fas fa-bars hamburger"></i>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#facilities">المرافق</a></li>
+                <li><a href="#packages">الحزم</a></li>
+                <li><a href="#health">الصحة</a></li>
+                <li><a href="#delivery">التوصيل</a></li>
+                <li><a href="#activities">الأنشطة</a></li>
+                <li><a href="#testimonials">آراء العملاء</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 1. الرئيسية (Hero ) -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>مرحباً بكم في فندق لوفينغ هومز</h1>
+            <p>أرقى تجربة فندقية للكلاب في قلب هونغ كونغ</p>
+            <a href="#contact" class="btn">احجز إقامة كلبك الآن</a>
+        </div>
+    </section>
+
+    <!-- 2. مرافق الفندق -->
+    <section id="facilities">
+        <h2 class="section-title">مرافقنا المتطورة</h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-snowflake"></i>
+                <h3>غرف مكيفة</h3>
+                <p>غرف مزودة بنظام تدفئة وتبريد تحت الأرضية لراحة تامة طوال العام.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-tv"></i>
+                <h3>ترفيه ذكي</h3>
+                <p>تلفزيونات مخصصة في الغرف لعرض محتوى مهدئ للكلاب أثناء راحتهم.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-tree"></i>
+                <h3>مراعي خارجية</h3>
+                <p>مساحات عشبية واسعة وآمنة للركض واللعب تحت أشعة الشمس.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. باقات الإقامة (الحزم) -->
+    <section id="packages" style="background:#f0f2f5;">
+        <h2 class="section-title">حزم الإقامة المتوفرة</h2>
+        <div class="grid">
+            <div class="card package-card">
+                <h3>باقة اليوم</h3>
+                <div class="package-price">79 HKD</div>
+                <ul class="package-features">
+                    <li><i class="fas fa-check"></i> المشي مرتين يومياً</li>
+                    <li><i class="fas fa-check"></i> منطقة لعب خارجية</li>
+                    <li><i class="fas fa-check"></i> مسار الرشاقة</li>
+                    <li><i class="fas fa-check"></i> حفر حفرة في الرمل</li>
+                </ul>
+                <a href="#contact" class="btn" style="background:var(--secondary)">اختر الباقة</a>
+            </div>
+            <div class="card package-card featured">
+                <div class="package-badge">الأكثر طلباً</div>
+                <h3>الحزمة المميزة</h3>
+                <div class="package-price">199 HKD</div>
+                <ul class="package-features">
+                    <li><i class="fas fa-check"></i> 4 جلسات أنشطة يومياً</li>
+                    <li><i class="fas fa-check"></i> مساحة لعب خاصة</li>
+                    <li><i class="fas fa-check"></i> تحديثات صور يومية</li>
+                    <li><i class="fas fa-check"></i> مكافآت بحث متقنة</li>
+                </ul>
+                <a href="#contact" class="btn">اختر الباقة</a>
+            </div>
+            <div class="card package-card">
+                <h3>الحزمة الكلاسيكية</h3>
+                <div class="package-price">129 HKD</div>
+                <ul class="package-features">
+                    <li><i class="fas fa-check"></i> 3 جلسات أنشطة يومياً</li>
+                    <li><i class="fas fa-check"></i> حظيرة لعب داخلية</li>
+                    <li><i class="fas fa-check"></i> منطقة للاسترخاء</li>
+                    <li><i class="fas fa-check"></i> جلسة حلاقة وتنظيف</li>
+                </ul>
+                <a href="#contact" class="btn" style="background:var(--secondary)">اختر الباقة</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. خدمات الرعاية الصحية -->
+    <section id="health">
+        <h2 class="section-title">الرعاية الصحية المتكاملة</h2>
+        <div style="display:flex; align-items:center; gap:40px; flex-wrap:wrap;">
+            <div style="flex:1; min-width:300px;">
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=800" style="width:100%; border-radius:20px; box-shadow:0 10px 30px rgba(0,0,0,0.1 );" alt="الرعاية البيطرية">
+            </div>
+            <div style="flex:1; min-width:300px;">
+                <h3>خدمات بيطرية 24/7</h3>
+                <p style="font-size:18px; line-height:1.8; color:#555; margin:20px 0;">نحن في لوفينغ هومز نضع سلامة كلبك في المقام الأول. نوفر عيادة بيطرية متكاملة تعمل على مدار الساعة طوال أيام الأسبوع تحت إشراف طاقم طبي متخصص في هونغ كونغ للتعامل مع أي حالات طارئة أو رعاية خاصة يحتاجها أصدقاؤنا الأوفياء.</p>
+                <ul style="list-style:none;">
+                    <li style="margin-bottom:10px;"><i class="fas fa-heartbeat" style="color:var(--primary); margin-left:10px;"></i> مراقبة صحية دورية</li>
+                    <li style="margin-bottom:10px;"><i class="fas fa-pills" style="color:var(--primary); margin-left:10px;"></i> إدارة الأدوية المخصصة</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. خدمة التوصيل الذكي -->
+    <section id="delivery" style="background:var(--dark); color:white;">
+        <h2 class="section-title" style="color:white">خدمة التوصيل من وإلى المكان</h2>
+        <div style="text-align:center; max-width:800px; margin:0 auto;">
+            <i class="fas fa-shuttle-van" style="font-size:60px; color:var(--primary); margin-bottom:20px;"></i>
+            <p style="font-size:20px; line-height:1.8; opacity:0.9;">نوفر خدمة نقل مريحة وآمنة لكلبك من منزلك في أي مكان في هونغ كونغ إلى الفندق والعودة مرة أخرى. سياراتنا مجهزة بأنظمة تهوية وأقفاص مريحة لضمان رحلة سعيدة لكلبك.</p>
+            <div style="margin-top:30px; display:flex; justify-content:center; gap:20px; flex-wrap:wrap;">
+                <div style="background:rgba(255,255,255,0.1); padding:20px; border-radius:15px; width:200px;">
+                    <h4>تغطية شاملة</h4>
+                    <p style="font-size:14px;">نغطي كافة مناطق هونغ كونغ</p>
+                </div>
+                <div style="background:rgba(255,255,255,0.1); padding:20px; border-radius:15px; width:200px;">
+                    <h4>مواعيد دقيقة</h4>
+                    <p style="font-size:14px;">نلتزم بالوقت المحدد للاستلام</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. الأنشطة اليومية -->
+    <section id="activities">
+        <h2 class="section-title">عالم من الأنشطة والمرح</h2>
+        <div class="grid">
+            <div class="activity-item">
+                <div class="activity-icon"><i class="fas fa-running"></i></div>
+                <div>
+                    <h4>مسار الرشاقة</h4>
+                    <p>تمارين بدنية ممتعة لزيادة لياقة كلبك.</p>
+                </div>
+            </div>
+            <div class="activity-item">
+                <div class="activity-icon"><i class="fas fa-umbrella-beach"></i></div>
+                <div>
+                    <h4>حفر الرمال</h4>
+                    <p>منطقة مخصصة للكلاب التي تعشق الحفر واللعب بالرمل.</p>
+                </div>
+            </div>
+            <div class="activity-item">
+                <div class="activity-icon"><i class="fas fa-dog"></i></div>
+                <div>
+                    <h4>التمشية في الغابات</h4>
+                    <p>جولات خارجية في طبيعة هونغ كونغ الخلابة.</p>
+                </div>
+            </div>
+            <div class="activity-item">
+                <div class="activity-icon"><i class="fas fa-bone"></i></div>
+                <div>
+                    <h4>مكافآت البحث</h4>
+                    <p>ألعاب ذكاء لتحفيز حواس الكلب الذهنية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. آراء العملاء -->
+    <section id="testimonials" style="background:#f9f9f9;">
+        <h2 class="section-title">ماذا يقول جيراننا في هونغ كونغ؟</h2>
+        <div class="grid">
+            <div class="card">
+                <div style="color:#FFD700; margin-bottom:15px;">⭐⭐⭐⭐⭐</div>
+                <p>"أفضل مكان لكلبي في هونغ كونغ. خدمة التوصيل وفرت علي الكثير من الوقت!"</p>
+                <h4 style="margin-top:15px;">السيد تشان - كولون</h4>
+            </div>
+            <div class="card">
+                <div style="color:#FFD700; margin-bottom:15px;">⭐⭐⭐⭐⭐</div>
+                <p>"الحزمة المميزة رائعة، الصور اليومية جعلتني مطمئناً تماماً طوال رحلتي."</p>
+                <h4 style="margin-top:15px;">السيدة لي - جزيرة هونغ كونغ</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. تواصل معنا -->
+    <section id="contact">
+        <h2 class="section-title">تواصل معنا في هونغ كونغ</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>معلومات الاتصال</h3>
+                <p><i class="fas fa-map-marker-alt" style="margin-left:10px;"></i> شارع فيكتوريا، هونغ كونغ سنترال</p>
+                <p><i class="fas fa-phone" style="margin-left:10px;"></i> +852 1234 5678</p>
+                <p><i class="fas fa-envelope" style="margin-left:10px;"></i> info@lovinghomes-hk.com</p>
+                <div style="width:100%; height:200px; background:#eee; border-radius:15px; margin-top:20px; display:flex; align-items:center; justify-content:center;">
+                    <span style="color:#999;">[ خريطة الموقع في هونغ كونغ ]</span>
+                </div>
+            </div>
+            <form onsubmit="return sendMessage()">
+                <input type="text" placeholder="الاسم الكامل" required>
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <textarea rows="5" placeholder="كيف يمكننا مساعدتك وكلبك؟" required></textarea>
+                <button class="btn" style="width:100%; border:none; cursor:pointer;">إرسال الطلب</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 فندق لوفينغ هومز للكلاب - هونغ كونغ. جميع الحقوق محفوظة.</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+
+    <!-- رابط لملف الجافاسكريبت الخاص بك -->
+    <script src="script.js"></script>
+
+</body>
+</html>
